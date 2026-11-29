@@ -202,6 +202,16 @@ img,video,canvas,svg{max-width:100%}
  #authTitle{font-size:clamp(26px,7vw,34px);overflow-wrap:anywhere}
  #authDesc{line-height:1.45;overflow-wrap:anywhere}
 }
+
+/* Product form alignment: keep every input inside its own responsive field cell,
+   including Android browsers using Desktop/PC mode. */
+#modal #productForm .formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;row-gap:4px;width:100%;min-width:0}
+#modal #productForm .formgrid>*{display:block;width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+#modal #productForm .formgrid label{width:100%;min-width:0;overflow-wrap:anywhere}
+#modal #productForm .formgrid input:not([type="checkbox"]),#modal #productForm .formgrid select{display:block;width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+#modal #productForm>button{max-width:100%}
+@media(max-width:760px){#modal #productForm .formgrid{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 </head><body>
 <div id="absSplash" style="position:fixed;inset:0;z-index:99999;background:linear-gradient(145deg,#071a35,#164b83);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;color:#fff;text-align:center"><img src="./logo.png" alt="ABS KANO" style="width:min(78vw,340px);height:auto;max-height:48vh;object-fit:contain;border-radius:22px"><div style="font-size:22px;font-weight:800;margin-top:20px">ABS KANO Business App</div><div style="font-size:13px;opacity:.85;margin-top:6px">ABS KANO LTD</div></div><script>window.addEventListener("load",()=>setTimeout(()=>document.getElementById("absSplash")?.remove(),1300));setTimeout(()=>document.getElementById("absSplash")?.remove(),4500);</script>
